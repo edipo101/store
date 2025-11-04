@@ -298,14 +298,6 @@
                           <div class="thumbnail" style="height: 365px;">
                               <div class="image view view-first" style="height: auto">
                                   <img style="width: 100%; display: block;" src="{{$anime->url_imagen}}" alt="image" />
-                                  {{-- <div class="mask">
-                                      <p>Your Text</p>
-                                      <div class="tools tools-bottom">
-                                          <a href="#"><i class="fa fa-link"></i></a>
-                                          <a href="#"><i class="fa fa-pencil"></i></a>
-                                          <a href="#"><i class="fa fa-times"></i></a>
-                                        </div>
-                                    </div> --}}
                                 </div>
                             <div class="caption" style="text-align: center">
                                 <p>{{$anime->titulo}}</p>
