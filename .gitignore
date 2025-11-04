@@ -3,6 +3,11 @@
 /public/build
 /public/hot
 /public/storage
+/public/vendors
+/public/build
+/public/js
+/public/css
+/public/images
 /storage/*.key
 /vendor
 .env
